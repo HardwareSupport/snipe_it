@@ -1652,5 +1652,5 @@ class Helper
             }
         }
         return $mismatched;
-    }        
+    }
 }
